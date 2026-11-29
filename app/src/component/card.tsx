@@ -8,6 +8,8 @@ interface CardProps {
   descricao: string;
   img: any;
   cargo?: string;
+  flipHorizontal?: boolean;
+  imageFormat?: 'landscape' | 'square';
   redesSociais?: {
     instagram?: string;
     linkedin?: string;
@@ -21,11 +23,15 @@ export default function Card({
   nome, 
   descricao, 
   cargo,
+  flipHorizontal = false,
+  imageFormat = 'landscape',
   redesSociais = {},
   citacao 
 }: CardProps) {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isHovered, setIsHovered] = useState(false);
+
+  const isSquareImage = imageFormat === 'square';
 
   const openModal = () => setIsModalOpen(true);
   const closeModal = () => setIsModalOpen(false);
@@ -40,12 +46,12 @@ export default function Card({
         onClick={openModal}
       >
         {/* Container da imagem */}
-        <div className="relative h-64 overflow-hidden">
+        <div className={`relative overflow-hidden ${isSquareImage ? 'aspect-square' : 'h-64'}`}>
           {img && (
             <img 
               src={img} 
               alt={nome}
-              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              className={`w-full h-full object-cover ${isSquareImage ? 'object-top' : ''} transition-transform duration-700 ${flipHorizontal ? '-scale-x-100 group-hover:-scale-x-110 group-hover:scale-y-110' : 'group-hover:scale-110'}`}
             />
           )}
           {/* Overlay gradiente */}
@@ -132,7 +138,7 @@ export default function Card({
                     <img 
                       src={img} 
                       alt={nome}
-                      className="w-full h-64 lg:h-full object-cover"
+                      className={`w-full object-cover ${isSquareImage ? 'aspect-square object-top' : 'h-64 lg:h-full'} ${flipHorizontal ? '-scale-x-100' : ''}`}
                     />
                   )}
                   <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black to-transparent lg:hidden">
