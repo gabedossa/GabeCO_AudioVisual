@@ -1,0 +1,54 @@
+{
+  "generator": "built-in image_gen",
+  "format": "WebP",
+  "assets": [
+    {
+      "theme": "Edição de Vídeo",
+      "file": "public/images/servicos/edicao-video.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 168748,
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one finished photographic image for a service card on the Gabe Audiovisual production company's website.\nStyle: premium, believable editorial photograph, cinematic studio lighting, charcoal and black equipment, warm amber highlights and controlled cool screen light; realistic materials, crisp focal subject, clean professional art direction. Natural rich midtones, the equipment and screens must remain clearly visible even when a website dark gradient is applied.\nComposition: landscape 1536 x 1024, full-bleed single scene, not a collage, no borders. Keep the main subject within the central 70% and in the upper-middle area so a shallow landscape card crop preserves it. No people, no hands. No brand logos, watermarks, titles, captions, or readable text. Monitors may show realistic interface shapes but absolutely no legible letters or words.\nSubject: a professional video editing workstation photographed at a three-quarter angle. One large central monitor clearly displays a cinematic shot of a winding river through lush Brazilian vegetation, with a visible multitrack video-edit timeline of neatly arranged colorful clip blocks below it. A second small monitor shows a collection of video thumbnail frames. A compact editing keyboard and a jog-wheel controller sit on the clean matte desk. The imagery on the monitor and the video timeline are the main focal points. A warmly lit acoustic studio background is softly blurred. Visually communicate assembling film shots and editing a story, rather than color grading or audio editing."
+    },
+    {
+      "theme": "Coloração de Vídeo",
+      "file": "public/images/servicos/coloracao-video.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 167900,
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one finished photographic image for a service card on the Gabe Audiovisual production company's website.\nStyle: premium, believable editorial photograph, cinematic studio lighting, charcoal and black equipment, warm amber highlights and controlled cool screen light; realistic materials, crisp focal subject, clean professional art direction. Natural rich midtones, the equipment and screens must remain clearly visible even when a website dark gradient is applied.\nComposition: landscape 1536 x 1024, full-bleed single scene, not a collage, no borders. Keep the main subject within the central 70% and in the upper-middle area so a shallow landscape card crop preserves it. No people, no hands. No brand logos, watermarks, titles, captions, or readable text. Monitors may show realistic interface shapes but absolutely no legible letters or words.\nSubject: a professional film color grading suite. The distinctive foreground subject is a premium matte black color grading control surface with exactly three polished spherical trackballs, illuminated rings, and small rotary knobs. Behind it, a large calibrated monitor shows the same cinematic natural landscape in a clear two-pane before-and-after comparison: neutral muted image on the left, richly balanced warm cinematic image on the right, not dramatically oversaturated. Small abstract color wheels and a color scope are visible on a secondary screen without labels. Warm amber side-light glints from the controller; clear tactile details. Visually unmistakable color correction, not a generic editing desk."
+    },
+    {
+      "theme": "Gravação de Áudio",
+      "file": "public/images/servicos/gravacao-audio.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 137438,
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one finished photographic image for a service card on the Gabe Audiovisual production company's website.\nStyle: premium, believable editorial photograph, cinematic studio lighting, charcoal and black equipment, warm amber highlights and controlled cool screen light; realistic materials, crisp focal subject, clean professional art direction. Natural rich midtones, the equipment and screens must remain clearly visible even when a website dark gradient is applied.\nComposition: landscape 1536 x 1024, full-bleed single scene, not a collage, no borders. Keep the main subject within the central 70% and in the upper-middle area so a shallow landscape card crop preserves it. No people, no hands. No brand logos, watermarks, titles, captions, or readable text. Monitors may show realistic interface shapes but absolutely no legible letters or words.\nSubject: close professional photograph of a large-diaphragm studio condenser microphone in a realistic shock mount, with a round black pop filter slightly to one side in front of it. Closed-back studio headphones rest neatly on a simple stand nearby. Acoustic wood slats and dark sound-absorbing panels create the recording booth backdrop. The microphone capsule housing and pop filter are sharply detailed, with warm amber rim lighting and soft neutral light on the metal, clean shallow depth of field. No computer monitor dominates. Communicate capturing pristine vocals and recorded sound; the microphone is the hero."
+    },
+    {
+      "theme": "Edição de Áudio",
+      "file": "public/images/servicos/edicao-audio.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 170220,
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one finished photographic image for a service card on the Gabe Audiovisual production company's website.\nStyle: premium, believable editorial photograph, cinematic studio lighting, charcoal and black equipment, warm amber highlights and controlled cool screen light; realistic materials, crisp focal subject, clean professional art direction. Natural rich midtones, the equipment and screens must remain clearly visible even when a website dark gradient is applied.\nComposition: landscape 1536 x 1024, full-bleed single scene, not a collage, no borders. Keep the main subject within the central 70% and in the upper-middle area so a shallow landscape card crop preserves it. No people, no hands. No brand logos, watermarks, titles, captions, or readable text. Monitors may show realistic interface shapes but absolutely no legible letters or words.\nSubject: professional sound post-production and audio editing workstation, clearly distinct from a microphone recording booth. A large desktop monitor dominates the composition and displays several horizontal audio tracks with detailed cyan, green and amber waveforms, an obvious single audio cut selection and a neat mixer section of vertical channel meters. All interfaces are abstract and unlabeled, no legible text. Two realistic compact nearfield studio speakers flank the monitor. A low-profile control surface with physical faders sits below it, with headphones resting beside it. There is no upright microphone and no video image. Clean desk, warm amber practical lighting, screen content is bright and readable as audio waveforms."
+    },
+    {
+      "theme": "Gravação de material audiovisual",
+      "file": "public/images/servicos/gravacao-audiovisual.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 100396,
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one finished photographic image for a service card on the Gabe Audiovisual production company's website.\nStyle: premium, believable editorial photograph, cinematic studio lighting, charcoal and black equipment, warm amber highlights and controlled cool screen light; realistic materials, crisp focal subject, clean professional art direction. Natural rich midtones, the equipment and screens must remain clearly visible even when a website dark gradient is applied.\nComposition: landscape 1536 x 1024, full-bleed single scene, not a collage, no borders. Keep the main subject within the central 70% and in the upper-middle area so a shallow landscape card crop preserves it. No people, no hands. No brand logos, watermarks, titles, captions, or readable text. Monitors may show realistic interface shapes but absolutely no legible letters or words.\nSubject: behind-the-scenes professional audiovisual filming setup. A realistic matte black digital cinema camera with a large cinema lens, compact matte box, top handle and small external field monitor sits on a sturdy tripod in the upper-middle foreground. Camera is seen from a compelling three-quarter front angle, lens prominent and realistic. The field monitor displays a simple framed interview set with no visible person. In the softly blurred background are a large rectangular softbox and a warm amber practical lamp on a tasteful small studio set. Clean organized production environment, realistic cables, no clutter. Visually communicate on-set cinematography and filming, not a camera product catalog or a computer editing room."
+    },
+    {
+      "theme": "Criação de Páginas Web",
+      "file": "public/images/servicos/criacao-web.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 143450,
+      "prompt": "Use case: photorealistic-natural.\nAsset type: one finished photographic image for a service card on the Gabe Audiovisual production company's website.\nStyle: premium, believable editorial photograph, cinematic studio lighting, charcoal and black equipment, warm amber highlights and controlled cool screen light; realistic materials, crisp focal subject, clean professional art direction. Natural rich midtones, the equipment and screens must remain clearly visible even when a website dark gradient is applied.\nComposition: landscape 1536 x 1024, full-bleed single scene, not a collage, no borders. Keep the main subject within the central 70% and in the upper-middle area so a shallow landscape card crop preserves it. No people, no hands. No brand logos, watermarks, titles, captions, or readable text. Monitors may show realistic interface shapes but absolutely no legible letters or words.\nSubject: modern professional web design and development workstation. An open laptop and a slim desktop monitor on a clean desk show the same elegant responsive website design in charcoal, white and amber: the larger screen shows a polished desktop page built from crisp layout rectangles, image placeholders, navigation shapes and a clean card grid, while a smartphone upright beside the laptop shows its matching mobile layout. A second narrow pane on the laptop shows abstract syntax-highlighted code lines with no legible words. The main emphasis is beautiful responsive page layouts across devices; this is not a video or audio timeline. Warm amber desk lamp, softly blurred dark creative studio backdrop, realistic devices and coherent perspectives."
+    }
+  ]
+}

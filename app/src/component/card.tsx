@@ -10,6 +10,7 @@ interface CardProps {
   cargo?: string;
   flipHorizontal?: boolean;
   imageFormat?: 'landscape' | 'square';
+  imageOverlay?: 'strong' | 'soft';
   redesSociais?: {
     instagram?: string;
     linkedin?: string;
@@ -25,6 +26,7 @@ export default function Card({
   cargo,
   flipHorizontal = false,
   imageFormat = 'landscape',
+  imageOverlay = 'strong',
   redesSociais = {},
   citacao 
 }: CardProps) {
@@ -55,7 +57,7 @@ export default function Card({
             />
           )}
           {/* Overlay gradiente */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-transparent" />
+          <div className={`absolute inset-0 bg-gradient-to-t ${imageOverlay === 'soft' ? 'from-black/40 via-black/5 to-transparent' : 'from-black via-black/70 to-transparent'}`} />
           
           {/* Cargo overlay */}
           <div className="absolute top-4 right-4">

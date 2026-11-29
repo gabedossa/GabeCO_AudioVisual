@@ -1,27 +1,23 @@
-import {
-  FilmIcon,
-  CameraIcon,
-  PencilSquareIcon,
-} from '@heroicons/react/24/outline'
+import Image from 'next/image'
 import Link from 'next/link'
 
 const services = [
   {
-    icon: FilmIcon,
+    image: '/images/servicos/gravacao-audiovisual.webp',
     tag: '01',
     title: 'Produção de Vídeos',
     description: 'Do conceito à entrega final, produzimos vídeos institucionais, comerciais e promocionais com qualidade cinematográfica.',
     href: '/servicos',
   },
   {
-    icon: CameraIcon,
+    image: '/images/servicos/coloracao-video.webp',
     tag: '02',
     title: 'Colorização Profissional',
     description: 'Color grading avançado para garantir que cada cena tenha o impacto visual e a identidade visual desejados.',
     href: '/servicos',
   },
   {
-    icon: PencilSquareIcon,
+    image: '/images/servicos/edicao-video.webp',
     tag: '03',
     title: 'Pós-Produção',
     description: 'Edição, efeitos visuais e finalização em 4K. Transformamos imagens brutas em obras-primas visuais.',
@@ -65,15 +61,20 @@ export default function Services() {
               href={service.href}
               className="group relative glass rounded-2xl p-8 hover:border-amber-500/30 transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_20px_60px_rgba(0,0,0,0.5)]"
             >
-              {/* Tag */}
-              <div className="text-xs font-black text-amber-500/30 group-hover:text-amber-500/60 transition-colors mb-8 tracking-widest">
-                {service.tag}
+              {/* Service image */}
+              <div className="relative -mx-8 -mt-8 mb-6 aspect-[3/2] overflow-hidden rounded-t-2xl">
+                <Image
+                  src={service.image}
+                  alt={service.title}
+                  fill
+                  sizes="(min-width: 1280px) 410px, (min-width: 768px) 33vw, calc(100vw - 48px)"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
               </div>
 
-              {/* Icon */}
-              <div className="mb-6 relative">
-                <div className="absolute -inset-2 rounded-xl bg-amber-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-sm"></div>
-                <service.icon className="relative h-10 w-10 text-amber-500 group-hover:text-amber-400 transition-colors" />
+              {/* Tag */}
+              <div className="text-xs font-black text-amber-500/30 group-hover:text-amber-500/60 transition-colors mb-4 tracking-widest">
+                {service.tag}
               </div>
 
               <h3 className="text-xl font-bold mb-3 text-white group-hover:text-amber-50 transition-colors">
