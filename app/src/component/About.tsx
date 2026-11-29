@@ -45,14 +45,15 @@ export default function About() {
 
           {/* Image Side */}
           <div className="lg:w-1/2 w-full">
-            <div className="relative">
+            <div className="relative w-full max-w-[22rem] mx-auto">
               {/* Decorative border */}
               <div className="absolute -inset-1 rounded-2xl bg-gradient-to-br from-amber-500/30 via-transparent to-transparent blur-sm"></div>
-              <div className="relative h-72 md:h-[28rem] rounded-2xl overflow-hidden">
+              <div className="relative aspect-[17/24] rounded-2xl overflow-hidden">
                 <Image
-                  src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                  alt="Equipe de produção"
+                  src="/img/Em_Transito.jpg"
+                  alt="Cartaz do documentário Em Trânsito"
                   fill
+                  sizes="(max-width: 399px) calc(100vw - 48px), 352px"
                   className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
